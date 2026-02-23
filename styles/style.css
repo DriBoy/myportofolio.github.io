@@ -1,0 +1,182 @@
+* {
+   box-sizing: border-box;
+}
+
+body {
+   margin: 0;
+   padding: 0;
+   background-color: rgb(34, 34, 34);
+   font-family: "Roboto", sans-serif;
+}
+
+.jumbotron {
+   padding: 60px;
+   background-image: url(../images/background_jumbotron.png);
+   text-align: center;
+   color: white;
+}
+
+nav {
+   background-color: black;
+   top: 0;
+   position: sticky;
+   padding: 2px;
+   z-index: 9999;
+}
+
+nav li {
+   display: inline;
+   list-style-type: none;
+   margin-right: 40px;
+}
+
+nav li a {
+   color: white;
+   text-decoration: none;
+   font-weight: 300;
+}
+
+nav li a:hover {
+   font-weight: bolder;
+}
+
+.card {
+   box-shadow: 0 4px 8px 0 rgba(148, 148, 148, 0.2);
+   border-radius: 10px;
+   padding: 40px;
+   margin-top: 40px;
+   background-color: rgb(59, 56, 56);
+   color: white;
+   height: 92%;
+}
+
+.isi {
+   display: inline;
+}
+
+.top {
+   display: flex;
+   align-items: stretch;
+   margin-bottom: 20px;
+}
+
+.bottom {
+   display: flex;
+   flex-direction: column;
+}
+
+#main {
+   width: 64%;
+   margin-right: 2%;
+   margin-left: 2%;
+   align-items: center;
+}
+
+#main2 {
+   margin-right: 2%;
+   margin-left: 2%;
+}
+
+aside {
+   width: 30%;
+   text-align: justify;
+   margin-right: 2%;
+}
+
+.profile header {
+   text-align: center;
+}
+
+.profile img {
+   max-width: 170px;
+}
+
+.sosmed {
+   display: inline-block;
+   width: 100%;
+}
+
+.sosmed img {
+   width: 25px;
+   height: 25px;
+   object-fit: contain;
+   margin-right: 1.5%;
+}
+
+#project img {
+   width: 100%;
+   max-height: 300px;
+
+   object-fit: cover;
+   object-position: center;
+}
+
+a {
+   text-decoration: none;
+   color: rgb(179, 145, 252);
+}
+
+.p-justify {
+   text-align: justify;
+}
+
+footer {
+   color: white;
+   text-align: center;
+   bottom: 0;
+}
+
+.container {
+   display: flex;
+}
+
+.project1,
+.project2 {
+   width: 45%;
+   margin-right: 5%;
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+
+.cert-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media screen and (max-width: 1000px) {
+   .top {
+      flex-direction: column;
+   }
+
+   #main,
+   aside {
+      width: 100%;
+      margin: 0;
+   }
+
+   .container {
+      flex-direction: column;
+   }
+
+   .project1,
+   .project2 {
+      width: 100%;
+      margin-right: 0;
+      margin-bottom: 20px;
+   }
+
+   .cert-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .cert-grid {
+        grid-template-columns: 1fr; 
+    }
+}
